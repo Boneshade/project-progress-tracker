@@ -1,0 +1,66 @@
+{
+  "last_updated": "2026-05-08",
+  "current_day_index": 4,
+  "task_states": {
+    "T1": {
+      "progress": 1.0,
+      "actual_hours": 4.0,
+      "started_at": "2026-05-04",
+      "completed_at": "2026-05-05"
+    },
+    "T2": {
+      "progress": 1.0,
+      "actual_hours": 4.5,
+      "started_at": "2026-05-06",
+      "completed_at": "2026-05-08"
+    },
+    "T3": {
+      "progress": 0.0,
+      "actual_hours": 0.0
+    },
+    "T4": {
+      "progress": 0.0,
+      "actual_hours": 0.0
+    },
+    "T5": {
+      "progress": 0.0,
+      "actual_hours": 0.0
+    },
+    "T6": {
+      "progress": 0.0,
+      "actual_hours": 0.0
+    },
+    "T7": {
+      "progress": 0.0,
+      "actual_hours": 0.0
+    },
+    "T8": {
+      "progress": 0.0,
+      "actual_hours": 0.0
+    },
+    "T9": {
+      "progress": 0.0,
+      "actual_hours": 0.0
+    },
+    "T10": {
+      "progress": 0.0,
+      "actual_hours": 0.0
+    }
+  },
+  "metrics": {
+    "time_progress": 0.133,
+    "planned_progress": 0.139,
+    "actual_progress": 0.194,
+    "schedule_variance_days": 1.7,
+    "is_behind": false,
+    "behind_severity": "on_track"
+  },
+  "current_critical_tasks": [
+    "T3",
+    "T4",
+    "T7",
+    "T8",
+    "T9"
+  ],
+  "at_risk_milestones": []
+}

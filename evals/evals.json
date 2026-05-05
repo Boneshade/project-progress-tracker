@@ -1,0 +1,61 @@
+{
+  "skill_name": "project-progress-tracker",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "我下个月要交一个 30 页的市场调研报告，今天 5 月 4 日，6 月 4 日要交。我每天能花 3 小时。帮我规划一下。",
+      "expected_output": "应该引导拆任务、识别关键路径、生成 master_plan.json",
+      "expected_actions": [
+        "询问项目目标和具体任务拆分",
+        "为每个任务估算工时",
+        "识别里程碑（如初稿、修改、终稿）",
+        "调用 init_project.py 生成计划",
+        "展示计划摘要并提示用户来打卡"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "今天写了报告的引言部分大约 60%，文献综述还没开始，昨晚被工作耽误了。",
+      "expected_output": "应该记录到 daily_log，跑进度分析，给出明日必做",
+      "expected_actions": [
+        "确认哪些任务对应引言和文献综述",
+        "调用 log_daily.py 记录进度",
+        "自动触发 analyze_progress.py 刷新状态",
+        "输出当前状态和明日必做清单"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "我感觉来不及了，怎么办？",
+      "expected_output": "应该跑调整算法，给出取舍建议和未来 3 天必做清单",
+      "expected_actions": [
+        "读取 progress_state.json 了解当前状态",
+        "调用 adjust_plan.py 生成调整计划",
+        "输出可砍任务的取舍建议",
+        "输出未来 3 天每日必做清单"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "我的项目现在进度怎么样？",
+      "expected_output": "应该输出完整进度报告，包括偏差天数、关键任务、风险点",
+      "expected_actions": [
+        "读取 progress_state.json",
+        "如果距上次打卡超过 1 天，提醒先打卡",
+        "运行 generate_briefing.py 输出完整简报",
+        "简报应包含：时间进度、任务进度、偏差天数、关键路径状态、风险预警"
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "明天我应该重点做什么？",
+      "expected_output": "应该输出明日必做清单，按优先级排序，关键路径任务在前",
+      "expected_actions": [
+        "读取 progress_state.json",
+        "运行 generate_briefing.py 提取明日必做部分",
+        "关键路径任务用 [关键] 前缀标识",
+        "每个任务标注预计耗时"
+      ]
+    }
+  ]
+}

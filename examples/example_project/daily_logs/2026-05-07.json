@@ -1,0 +1,14 @@
+{
+  "date": "2026-05-07",
+  "completed": [],
+  "in_progress": [
+    {
+      "task_id": "T2",
+      "progress_delta": 0.5,
+      "hours_spent": 2
+    }
+  ],
+  "blockers": "",
+  "mood": "ok",
+  "notes": "学了 for/while 循环和基本的函数定义"
+}

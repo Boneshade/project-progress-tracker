@@ -1,0 +1,14 @@
+{
+  "date": "2026-05-08",
+  "completed": [
+    {
+      "task_id": "T2",
+      "progress_delta": 0.4,
+      "hours_spent": 2
+    }
+  ],
+  "in_progress": [],
+  "blockers": "",
+  "mood": "good",
+  "notes": "学完了函数参数、作用域、lambda，T2 完成"
+}

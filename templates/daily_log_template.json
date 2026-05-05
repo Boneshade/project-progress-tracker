@@ -1,0 +1,20 @@
+{
+  "date": "",
+  "completed": [
+    {
+      "task_id": "",
+      "progress_delta": 1.0,
+      "hours_spent": 0
+    }
+  ],
+  "in_progress": [
+    {
+      "task_id": "",
+      "progress_delta": 0.0,
+      "hours_spent": 0
+    }
+  ],
+  "blockers": "",
+  "mood": "ok",
+  "notes": ""
+}

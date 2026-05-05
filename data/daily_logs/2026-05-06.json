@@ -1,0 +1,14 @@
+{
+  "date": "2026-05-06",
+  "completed": [],
+  "in_progress": [
+    {
+      "task_id": "T2",
+      "progress_delta": 0.1,
+      "hours_spent": 0.5
+    }
+  ],
+  "blockers": "加班",
+  "mood": "tired",
+  "notes": "加班到很晚，只看了半小时 if/else"
+}

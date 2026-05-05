@@ -1,0 +1,181 @@
+{
+  "project_name": "30天学完Python",
+  "created_at": "2026-05-05",
+  "start_date": "2026-05-04",
+  "deadline": "2026-06-03",
+  "total_days": 31,
+  "daily_capacity_hours": 2,
+  "tasks": [
+    {
+      "id": "T1",
+      "name": "环境搭建与基础语法",
+      "estimated_hours": 6,
+      "dependencies": [],
+      "is_critical_path": true,
+      "is_milestone": false,
+      "scheduled_start": "2026-05-04",
+      "scheduled_end": "2026-05-06",
+      "priority": "high",
+      "notes": "安装 Python、IDE，学习变量、数据类型、运算符"
+    },
+    {
+      "id": "T2",
+      "name": "流程控制与函数",
+      "estimated_hours": 8,
+      "dependencies": [
+        "T1"
+      ],
+      "is_critical_path": true,
+      "is_milestone": false,
+      "scheduled_start": "2026-05-07",
+      "scheduled_end": "2026-05-10",
+      "priority": "high",
+      "notes": "if/for/while、函数定义、参数传递、作用域"
+    },
+    {
+      "id": "T3",
+      "name": "数据结构深入",
+      "estimated_hours": 10,
+      "dependencies": [
+        "T2"
+      ],
+      "is_critical_path": true,
+      "is_milestone": false,
+      "scheduled_start": "2026-05-11",
+      "scheduled_end": "2026-05-15",
+      "priority": "high",
+      "notes": "list/dict/set/tuple、推导式、排序、常用算法"
+    },
+    {
+      "id": "T4",
+      "name": "面向对象编程",
+      "estimated_hours": 8,
+      "dependencies": [
+        "T3"
+      ],
+      "is_critical_path": true,
+      "is_milestone": false,
+      "scheduled_start": "2026-05-16",
+      "scheduled_end": "2026-05-19",
+      "priority": "high",
+      "notes": "类、继承、多态、魔法方法、属性装饰器"
+    },
+    {
+      "id": "T5",
+      "name": "文件与异常处理",
+      "estimated_hours": 6,
+      "dependencies": [
+        "T2"
+      ],
+      "is_critical_path": false,
+      "is_milestone": false,
+      "scheduled_start": "2026-05-16",
+      "scheduled_end": "2026-05-18",
+      "priority": "medium",
+      "notes": "读写文件、上下文管理器、try/except/raise"
+    },
+    {
+      "id": "T6",
+      "name": "模块与包管理",
+      "estimated_hours": 4,
+      "dependencies": [
+        "T5"
+      ],
+      "is_critical_path": false,
+      "is_milestone": false,
+      "scheduled_start": "2026-05-20",
+      "scheduled_end": "2026-05-21",
+      "priority": "medium",
+      "notes": "import 机制、pip、虚拟环境、发布自己的包"
+    },
+    {
+      "id": "T7",
+      "name": "常用标准库实战",
+      "estimated_hours": 8,
+      "dependencies": [
+        "T3",
+        "T5"
+      ],
+      "is_critical_path": true,
+      "is_milestone": false,
+      "scheduled_start": "2026-05-19",
+      "scheduled_end": "2026-05-22",
+      "priority": "medium",
+      "notes": "os/pathlib/datetime/json/re/collections"
+    },
+    {
+      "id": "T8",
+      "name": "数据库与 Web 基础",
+      "estimated_hours": 8,
+      "dependencies": [
+        "T4",
+        "T7"
+      ],
+      "is_critical_path": true,
+      "is_milestone": false,
+      "scheduled_start": "2026-05-23",
+      "scheduled_end": "2026-05-26",
+      "priority": "high",
+      "notes": "SQLite 基础、Flask 入门、HTTP 协议"
+    },
+    {
+      "id": "T9",
+      "name": "综合项目：个人记账系统",
+      "estimated_hours": 10,
+      "dependencies": [
+        "T8",
+        "T6"
+      ],
+      "is_critical_path": true,
+      "is_milestone": false,
+      "scheduled_start": "2026-05-27",
+      "scheduled_end": "2026-05-31",
+      "priority": "high",
+      "notes": "综合运用所学，完成一个完整的命令行应用"
+    },
+    {
+      "id": "T10",
+      "name": "代码规范与测试入门",
+      "estimated_hours": 4,
+      "dependencies": [
+        "T6"
+      ],
+      "is_critical_path": false,
+      "is_milestone": false,
+      "scheduled_start": "2026-05-23",
+      "scheduled_end": "2026-05-24",
+      "priority": "low",
+      "notes": "PEP8、pytest、unittest、代码格式化"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "M1",
+      "name": "基础语法掌握",
+      "date": "2026-05-10",
+      "depends_on": [
+        "T1",
+        "T2"
+      ]
+    },
+    {
+      "id": "M2",
+      "name": "面向对象通关",
+      "date": "2026-05-21",
+      "depends_on": [
+        "T3",
+        "T4"
+      ]
+    },
+    {
+      "id": "M3",
+      "name": "综合项目交付",
+      "date": "2026-06-03",
+      "depends_on": [
+        "T8",
+        "T9",
+        "T10"
+      ]
+    }
+  ]
+}

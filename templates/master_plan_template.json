@@ -1,0 +1,30 @@
+{
+  "project_name": "",
+  "created_at": "",
+  "start_date": "",
+  "deadline": "",
+  "total_days": 0,
+  "daily_capacity_hours": 0,
+  "tasks": [
+    {
+      "id": "T1",
+      "name": "",
+      "estimated_hours": 0,
+      "dependencies": [],
+      "is_critical_path": false,
+      "is_milestone": false,
+      "scheduled_start": "",
+      "scheduled_end": "",
+      "priority": "medium",
+      "notes": ""
+    }
+  ],
+  "milestones": [
+    {
+      "id": "M1",
+      "name": "",
+      "date": "",
+      "depends_on": []
+    }
+  ]
+}

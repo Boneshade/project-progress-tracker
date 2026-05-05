@@ -1,0 +1,14 @@
+{
+  "date": "2026-05-04",
+  "completed": [],
+  "in_progress": [
+    {
+      "task_id": "T1",
+      "progress_delta": 0.3,
+      "hours_spent": 2
+    }
+  ],
+  "blockers": "",
+  "mood": "motivated",
+  "notes": "安装了 Python 和 VS Code，学了变量和基本类型"
+}

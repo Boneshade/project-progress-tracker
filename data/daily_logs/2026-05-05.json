@@ -1,0 +1,14 @@
+{
+  "date": "2026-05-05",
+  "completed": [
+    {
+      "task_id": "T1",
+      "progress_delta": 0.7,
+      "hours_spent": 2
+    }
+  ],
+  "in_progress": [],
+  "blockers": "",
+  "mood": "good",
+  "notes": "学完了运算符和字符串操作，T1 完成"
+}
